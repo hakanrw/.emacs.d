@@ -22,4 +22,5 @@
           (lambda ()
             (display-line-numbers-mode 0)))
 
-(define-key vterm-mode-map (kbd "C-q") #'vterm-send-next-key)
+(with-eval-after-load 'vterm
+  (define-key vterm-mode-map (kbd "C-q") #'vterm-send-next-key))
